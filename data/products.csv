@@ -1,0 +1,41 @@
+product_id,product_name,category,unit_price,stock_quantity,rating
+P1001,Wireless Noise-Cancelling Headphones,Electronics,149.99,120,4.7
+P1002,4K USB-C Docking Station,Electronics,89.5,85,4.5
+P1003,Mechanical Gaming Keyboard,Electronics,119.0,95,4.6
+P1004,Ergonomic Wireless Mouse,Electronics,49.99,180,4.4
+P1005,Smart Fitness Watch Pro,Electronics,199.0,65,4.6
+P1006,Portable SSD 1TB,Electronics,109.99,110,4.8
+P1007,Webcam HD 1080p,Electronics,59.99,70,4.1
+P1008,Bluetooth Mini Projector,Electronics,229.0,35,3.9
+P1009,Programmable Espresso Maker,Home & Kitchen,179.99,55,4.7
+P1010,Digital Air Fryer 5L,Home & Kitchen,99.95,90,4.6
+P1011,Stainless Steel Electric Kettle,Home & Kitchen,42.5,140,4.5
+P1012,HEPA Air Purifier,Home & Kitchen,139.0,60,4.5
+P1013,Non-Stick Cookware Set (8-Pc),Home & Kitchen,129.99,45,4.4
+P1014,Bamboo Spice Rack Organizer,Home & Kitchen,28.0,110,4.0
+P1015,Manual Herb Grinder Mill,Home & Kitchen,19.5,95,3.7
+P1016,Merino Wool Crewneck Sweater,Fashion,79.99,130,4.6
+P1017,Waterproof Travel Backpack,Fashion,68.0,150,4.7
+P1018,Classic Polarized Sunglasses,Fashion,45.0,160,4.3
+P1019,Slim-Fit Stretch Chinos,Fashion,54.99,140,4.4
+P1020,Leather Minimalist Wallet,Fashion,39.95,175,4.5
+P1021,Canvas Weekender Tote,Fashion,52.0,80,4.0
+P1022,Silk Patterned Pocket Square,Fashion,22.0,75,3.8
+P1023,Adjustable Dumbbell Set (24kg),Sports & Fitness,165.0,40,4.8
+P1024,Non-Slip TPE Yoga Mat,Sports & Fitness,34.99,200,4.6
+P1025,Insulated Stainless Water Bottle,Sports & Fitness,27.5,220,4.7
+P1026,Resistance Bands 5-Pack,Sports & Fitness,24.99,190,4.5
+P1027,Foam Muscle Roller,Sports & Fitness,29.99,125,4.2
+P1028,Weighted Jump Rope,Sports & Fitness,18.99,145,3.9
+P1029,Data Science Handbook,Books & Stationery,48.0,110,4.8
+P1030,Hardcover Dotted Bullet Journal,Books & Stationery,19.99,240,4.6
+P1031,Fountain Pen Gift Set,Books & Stationery,36.5,95,4.4
+P1032,Ergonomic Desk Pad Mat,Books & Stationery,26.0,160,4.5
+P1033,Acrylic Desktop File Tray,Books & Stationery,24.0,85,3.9
+P1034,Calligraphy Practice Workbook,Books & Stationery,15.5,100,3.8
+P1035,Vitamin C Brightening Serum,Beauty & Personal Care,32.0,170,4.7
+P1036,Ionic Hair Dryer Pro,Beauty & Personal Care,84.99,75,4.5
+P1037,Hydrating Hyaluronic Moisturizer,Beauty & Personal Care,29.5,185,4.6
+P1038,Electric Sonic Toothbrush,Beauty & Personal Care,64.0,110,4.7
+P1039,Cedarwood Beard Grooming Kit,Beauty & Personal Care,38.0,90,4.1
+P1040,Mineral Exfoliating Foot Scrub,Beauty & Personal Care,16.99,130,3.7
